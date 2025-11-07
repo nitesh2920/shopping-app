@@ -1,0 +1,104 @@
+.receipt-modal {
+  max-width: 550px;
+}
+
+.receipt-content {
+  padding: 1.5rem;
+}
+
+.receipt-success {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  color: white;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.success-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.receipt-success p {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.receipt-details {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.receipt-row:last-child {
+  border-bottom: none;
+}
+
+.receipt-row span:first-child {
+  color: #666;
+  font-weight: 500;
+}
+
+.receipt-row strong {
+  color: #ff6b35;
+  font-weight: 700;
+}
+
+.receipt-items {
+  margin-bottom: 1.5rem;
+}
+
+.receipt-items h3 {
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.receipt-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid #eee;
+  color: #666;
+}
+
+.receipt-item:last-child {
+  border-bottom: none;
+}
+
+.receipt-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.receipt-total strong {
+  color: #ff6b35;
+}
+
+@media (max-width: 480px) {
+  .receipt-success {
+    padding: 1.5rem 1rem;
+  }
+
+  .success-icon {
+    font-size: 3rem;
+  }
+
+  .receipt-success p {
+    font-size: 1.1rem;
+  }
+}
